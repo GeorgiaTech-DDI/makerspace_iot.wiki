@@ -1,6 +1,6 @@
-[Home](https://github.gatech.edu/InventionStudio/makerspace_iot)
+[Home](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/IoT-Box)
 
-[Documentation](https://github.gatech.edu/InventionStudio/makerspace_iot/wiki/Documentation)
-* [**IoT Box**](https://github.gatech.edu/InventionStudio/makerspace_iot/wiki/iotBox_docs)
-* [Portenta X8](https://github.gatech.edu/InventionStudio/makerspace_iot/wiki/portentaX8_docs)
-* [Archived](https://github.gatech.edu/InventionStudio/makerspace_iot/wiki/tutorials_esp)
+[IoT Box](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/IoT-Box)
+* [Mechanical](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Mechanical)
+* [Electrical](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Electrical)
+* [Firmware](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Firmware)
