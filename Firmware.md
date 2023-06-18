@@ -3,7 +3,7 @@
 ## [1. Requirements ⛓️](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Firmware-Requirements)
 Mainly includes essential hardware for the project.
 
-## [2. Setting up BBB at Georgia Tech 🐝](https://github.gatech.edu/InventionStudio/makerspace_iot/wiki/setup_BBB#setting-up-bbb-at-georgia-tech)
+## [2. Setting up BBB at Georgia Tech 🐝](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/BBB-Setup)
 Steps were taken to set up Beagle Bone Black for AWS and Teensy communication.
 
 ## [(Optional) Connecting BBB to Eduroam 📶](https://github.gatech.edu/InventionStudio/makerspace_iot/wiki/iotBox_bbb_eduroam)
