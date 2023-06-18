@@ -1,6 +1,6 @@
 # IoT Box - Firmware
 
-## [1. Requirements ⛓️](https://github.gatech.edu/InventionStudio/makerspace_iot/wiki/iot_Box_firmware_requirements)
+## [1. Requirements ⛓️](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Firmware-Requirements)
 Mainly includes essential hardware for the project.
 
 ## [2. Setting up BBB at Georgia Tech 🐝](https://github.gatech.edu/InventionStudio/makerspace_iot/wiki/setup_BBB#setting-up-bbb-at-georgia-tech)
