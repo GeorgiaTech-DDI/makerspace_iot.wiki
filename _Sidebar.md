@@ -1,4 +1,4 @@
-[Home](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/IoT-Box)
+[Home](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki)
 
 [IoT Box](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/IoT-Box)
 * [Mechanical](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Mechanical)
