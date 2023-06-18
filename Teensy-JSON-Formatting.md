@@ -16,6 +16,6 @@ JSON formatting is very important for sensor data organization in an Internet of
 ```
 This format can be easily understood by IoT Core and will be displayed in a "pretty print" JSON format as seen in the image below:
 
-![IoT Core JSON formatting](images/iot_core_json_formatting.png)
+![IoT Core JSON formatting](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/315f0e2da76a6bdf28a2d7c3d904a11a80edfafb/images/iot_core_json_formatting.png)
 
 To achieve this, the `ArduinoJSON` library will be utlized. This can be seen in the test code used linked [here](spring23/teensy_serialJson/teensy_serialJson.ino). Note that the test code uses a shared randomly generated variable at the moment as the electrical circuitry has not been finalized yet.
