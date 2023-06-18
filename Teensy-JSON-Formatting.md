@@ -1,0 +1,21 @@
+# Teensy JSON Formatting
+JSON formatting is very important for sensor data organization in an Internet of Things (IoT)-based system. This allows for multiple sensor data to be sent in an organized manner to AWS IoT Core in one message. In this project, the data will be sent in the following format and example below:
+```
+{
+    "sct-013": 
+        {
+            "sensor": "Current",
+            "value": 9.3
+        },
+    "acs": 
+        {
+            "sensor": "Current",
+            "value": 9.7
+        }
+}
+```
+This format can be easily understood by IoT Core and will be displayed in a "pretty print" JSON format as seen in the image below:
+
+![IoT Core JSON formatting](images/iot_core_json_formatting.png)
+
+To achieve this, the `ArduinoJSON` library will be utlized. This can be seen in the test code used linked [here](spring23/teensy_serialJson/teensy_serialJson.ino). Note that the test code uses a shared randomly generated variable at the moment as the electrical circuitry has not been finalized yet.
