@@ -1,1 +1,13 @@
-Everything you want to know to get started with the project!
+💡Everything you want to know about the project!
+
+***
+## ➡️Project Aim
+## ➡️Project inspiration 
+Research Gap we found after reading research papers: high cost..........
+
+## ➡️Project Goals
+## ➡️Project Expectations
+## ➡️Project Teams
+## ➡️General Project software used - Asana, Teams, Github, Google Drive.
+## ➡️What steps do new people have to take to understand the project?
+* Add the documentation for MPU 6050 we made like video link etc?
