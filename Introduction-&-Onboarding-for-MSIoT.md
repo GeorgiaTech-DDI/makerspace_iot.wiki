@@ -10,4 +10,6 @@ Research Gap we found after reading research papers: high cost..........
 ## ➡️Project Teams
 ## ➡️General Project software used - Asana, Teams, Github, Google Drive.
 ## ➡️What steps do new people have to take to understand the project?
+## ➡️Agile manual 
+
 * Add the documentation for MPU 6050 we made like video link etc?
