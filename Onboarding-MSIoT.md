@@ -1,0 +1,1 @@
+Everything you want to know to get started with the project!
