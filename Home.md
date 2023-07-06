@@ -1,6 +1,6 @@
 # Documentation
 <p align="center">
-  <img src="https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/315f0e2da76a6bdf28a2d7c3d904a11a80edfafb/images/elements/iot_Box_BBB.png" />
+  <img src="[images/new11.png](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/beee11941cdedf763fe7f329c9384ab4d030bee3/images/new11.png)" />
 </p>
 
 ## [IoT Box](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/IoT-Box)
