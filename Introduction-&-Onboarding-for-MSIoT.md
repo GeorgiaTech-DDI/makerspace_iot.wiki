@@ -2,10 +2,12 @@
 
 ***
 ## ➡️Project Aim
+Enable data collection for various machine parameters in Flower Invention Studio.
 ## ➡️Project inspiration 
-Research Gap we found after reading research papers: high cost..........
+After going through various research papers we realised there was no paper which provided holistic knowledge of principles of mechanical, electrical, electronics and computer science to set up predictive maintenance in makerspace environment. The predictive maintenance techniques being used in the industry are complex, proprietary and expensive to implement.
 ## user stories
 ## ➡️Project Goals
+We have made an IoT infrastructure which utilizes sensors to gather data on various machine parameters like current, vibration, temperature etc. These machine parameters are constantly measured and stored in a cloud warehouse.
 ## ➡️Project Expectations
 ## ➡️Project Teams
 ## ➡️General Project software used - Asana, Teams, Github, Google Drive.
