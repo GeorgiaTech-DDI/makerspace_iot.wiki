@@ -19,7 +19,8 @@ We have made an IoT infrastructure which utilizes sensors to gather data on vari
 ## ➡️General Project software used - Asana, Teams, Github, Google Drive.
 ## ➡️What steps do new people have to take to understand the project?
 
-Know everything about vibration sensor MPU-6050: https://docs.google.com/document/d/1r2neOi8uGhan92e9DjsKKtxxqDJiMkUF84l4lC0W1Pw/edit?usp=sharing
+- Know everything about vibration sensor MPU-6050: https://docs.google.com/document/d/1r2neOi8uGhan92e9DjsKKtxxqDJiMkUF84l4lC0W1Pw/edit?usp=sharing <br />
+-  Know everything about temperature sensor MLX90614: https://docs.google.com/document/d/1phhB3WFZrKpIGyd0-lIQMWgj1KDxEgaFxqxmANvgIL0/edit?usp=sharing
 
 ## ➡️[Agile Manual](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Agile-Manual) 
-The Makerspace IoT project utilizes certain aspects of the Agile methodology to make tasks delegation, assigning, and completion more efficient. This guide provides a way for new project members to understand what application and processes we have on a weekly basis.
+The Makerspace IoT project utilizes certain aspects of the Agile methodology to make tasks delegation, assigning, and completion more efficient. This guide provides a way for new project members to understand what applications and processes we have on a weekly basis.
