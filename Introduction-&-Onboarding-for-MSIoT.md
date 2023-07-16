@@ -10,6 +10,12 @@ After going through various research papers we realised there was no paper which
 We have made an IoT infrastructure which utilizes sensors to gather data on various machine parameters like current, vibration, temperature etc. These machine parameters are constantly measured and stored in a cloud warehouse.
 ## ➡️Project Expectations
 ## ➡️Project Teams
+## ➡️Hardware used
+- Microcontroller: Teensy <br />
+- Microprocessor: Beaglebone black <br />
+- Vibration sensor: MPU 6050 <br />
+- Temperature sensor <br />
+## ➡️Softwares used
 ## ➡️General Project software used - Asana, Teams, Github, Google Drive.
 ## ➡️What steps do new people have to take to understand the project?
 
