@@ -5,7 +5,9 @@
 Enable data collection for various machine parameters in Flower Invention Studio.
 ## ➡️Project inspiration 
 After going through various research papers we realised there was no paper which provided holistic knowledge of principles of mechanical, electrical, electronics and computer science to set up predictive maintenance in makerspace environment. The predictive maintenance techniques being used in the industry are complex, proprietary and expensive to implement.
-## user stories
+## ➡️ User Stories
+As a PI, I want to have a way to know when the Cold Cut Saw is broken.
+As a PI, I want to have a way to monitor the Cold Cut Saw in realtime to know when it needs maintenance.
 ## ➡️Project Goals
 We have made an IoT infrastructure which utilizes sensors to gather data on various machine parameters like current, vibration, temperature etc. These machine parameters are constantly measured and stored in a cloud warehouse.
 ## ➡️Project Expectations
