@@ -12,7 +12,7 @@ We have made an IoT infrastructure which utilizes sensors to gather data on vari
 ## ➡️Project Teams
 ## ➡️Hardware used
 - Microcontroller: Teensy <br />
-- Microprocessor: Beaglebone black <br />
+- Microprocessor: Beaglebone Black Wireless <br />
 - Vibration sensor: MPU 6050 <br />
 - Temperature sensor <br />
 ## ➡️Softwares used
