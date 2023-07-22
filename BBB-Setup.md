@@ -30,5 +30,19 @@ After connecting the BBB to `GTOther`, the device must be registered with Georig
 
 **Note:** if connecting to Georgia Tech GTOther Wi-Fi, there can often be disconnections. An alternative to this is through eduroam which is documented [here](https://github.gatech.edu/InventionStudio/makerspace_iot/wiki/iotBox_bbb_eduroam).
 
+## Connecting BBB by Configuring Wifi
+Another alternative option to the ones above is to create a config file that will allow for the saving of different networks in an organized manner while also enabling auto-connect to solely the networks we want. This makes the connecting of networks with the BBB less hectic and more controlled. To achieve this the usual access point must be identified. 
+
+Next the config file has to be created so that the BBB can connect to a secure access point:
+```
+cat <<EOF > [SSID].config
+> [service_wifi_[hash]_managed_psk]
+> Type = wifi
+> Name = [SSID]
+> Passphrase: [Passphrase]
+EOF
+```
+By doing this, the BBB should automatically attempt to auto-connect to the specified network.
+
 ## References
 Factory Information Systems Center
