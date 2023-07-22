@@ -19,8 +19,13 @@ We have made an IoT infrastructure which utilizes sensors to gather data on vari
 - Microprocessor: Beaglebone Black Wireless <br />
 - Vibration sensor: MPU 6050 <br />
 - Temperature sensor <br />
+
 ## ➡️Softwares used
-## ➡️General Project software used - Asana, Teams, Github, Google Drive.
+- Asana: Project Management
+- Teams
+- Github
+- Google Drive
+
 ## ➡️What steps do new people have to take to understand the project?
 
 - Know everything about vibration sensor MPU-6050: https://docs.google.com/document/d/1r2neOi8uGhan92e9DjsKKtxxqDJiMkUF84l4lC0W1Pw/edit?usp=sharing <br />
