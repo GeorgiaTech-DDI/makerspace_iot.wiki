@@ -2,7 +2,7 @@
 JSON formatting is very important for sensor data organization in an Internet of Things (IoT)-based system. This allows for multiple sensor data to be sent in an organized manner to AWS IoT Core in one message. The final aim of this format is to replicate the Sparkplug format which send datas in JSON packages. In this project, the data will be sent in the following format and example below:
 ```
 {
-    assetID: "Cold_Cut_Saw_1,
+    assetID: "Cold_Cut_Saw_1",
     timestamp: 11398771,
     dataItemID: "Kalman_Machine_Angle_Roll",
     value: 24.30388832,
