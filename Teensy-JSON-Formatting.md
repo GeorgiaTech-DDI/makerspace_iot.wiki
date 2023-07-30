@@ -1,17 +1,12 @@
 # Teensy JSON Formatting
-JSON formatting is very important for sensor data organization in an Internet of Things (IoT)-based system. This allows for multiple sensor data to be sent in an organized manner to AWS IoT Core in one message. In this project, the data will be sent in the following format and example below:
+JSON formatting is very important for sensor data organization in an Internet of Things (IoT)-based system. This allows for multiple sensor data to be sent in an organized manner to AWS IoT Core in one message. The final aim of this format is to replicate the Sparkplug format which send datas in JSON packages. In this project, the data will be sent in the following format and example below:
 ```
 {
-    "sct-013": 
-        {
-            "sensor": "Current",
-            "value": 9.3
-        },
-    "acs": 
-        {
-            "sensor": "Current",
-            "value": 9.7
-        }
+    assetID: "Cold_Cut_Saw_1,
+    timestamp: 11398771,
+    dataItemID: "Kalman_Machine_Angle_Roll",
+    value: 24.30388832,
+    currentTime: "2023-07-23T03:41:20.695Z"
 }
 ```
 This format can be easily understood by IoT Core and will be displayed in a "pretty print" JSON format as seen in the image below:
