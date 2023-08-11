@@ -21,10 +21,16 @@ We have made an IoT infrastructure which utilizes sensors to gather data on vari
 - Temperature sensor <br />
 
 ## ➡️Softwares used
-- Asana: Project Management
-- Teams
-- Github
-- Google Drive
+### Asana
+Mainly used for project managing and assigning. Anything that deals with the progress of the project goes through Asana first. 
+### Microsoft Teams
+Teams is used as a chatting tool between different sub-teams in MSIoT and also a way to communicate between team members. Any announcements will be done there.
+### Github
+Where all the programs and code will be stored. GitHub Wiki is also where the documentation of project will be stored.
+### Google Drive
+Used to store any processing files that are not at the documentation level yet.
+### Google Meet
+This project will meet through google meets and meetings will be scheduled here.
 
 ## ➡️What steps do new people have to take to understand the project?
 
