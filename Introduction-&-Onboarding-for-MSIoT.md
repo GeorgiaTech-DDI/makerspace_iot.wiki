@@ -14,6 +14,11 @@ As a PI, I want to have a way to monitor the Cold Cut Saw in real time to know w
 We have made an IoT infrastructure which utilizes sensors to gather data on various machine parameters like current, vibration, temperature etc. These machine parameters are constantly measured and stored in a cloud warehouse.
 ## ➡️Project Expectations
 ## ➡️Project Teams
+| Analytics      | Cloud/AWS | Sensor |
+| ----------- | ----------- | ----------- | 
+| Goal 1: To analyze the gathered data and work towards predictive maintenance. | Goal 1: Handle process from IoT Core to Dashboard.       | Goal 1: Provide a sensor suite that can record machine data.       |
+|    | Goal 2: Scale monitoring to multiple machines.   | Goal 2: Create and improve firmware for data transfer to cloud.   |
+| Lead: Aditya Jarial      | Lead: TBD      | Lead: Gate Tangchartsiri |
 ## ➡️Hardware used
 - Microcontroller: Teensy <br />
 - Microprocessor: Beaglebone Black Wireless <br />
