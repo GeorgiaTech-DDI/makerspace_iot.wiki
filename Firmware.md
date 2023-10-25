@@ -20,3 +20,6 @@ The circuitry that is required for the communication between the Teensy and the 
 
 ## [6. Teensy Sensor Data JSON Formatting 📈](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Teensy-JSON-Formatting)
 Steps needed to take to 'jsonify' the sensor data received in realtime by the Teensy.
+
+## [7. Python Alternative Method for Serial Communication 🐍](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Python-Serial_Communication)
+Steps needed for the BBB to communicate with Teensy using Python. This is alternative method if Node-RED ends up not working.
