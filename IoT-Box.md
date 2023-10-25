@@ -5,13 +5,13 @@ The IoT Box project aims to create an Internet of Things architecture that monit
 The IoT Box project is mainly split into four sub-parts which include:
 ## [Housing](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Housing) ⚙️
 Product housing and sensor implementation into the machine.
-## [Sensors](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Electrical) ⚡
+## [Sensors](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Sensors) ⚡
 Circuitry design for the ACS and SCT sensor used. Microcontroller implementation to sensors.
 ## [Firmware](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Firmware) 🖥️
 Programming of BBB and Teensy Firmware to connect to IoT Core.
-## [Software](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Software) 🌐
+## [Software](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Cloud) 🌐
 Processing of received data to AWS IoT Core, lambda functions, and RDS. Display data in a Grafana dashboard.
-## [Predictive Maintenence Research](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Predictive-Maintenece)
+## [Analytics](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Analytics)
 
 ## Resources/References
 [Live Project Gantt Chart](https://gtvault.sharepoint.com/:x:/s/VIP-VX4SMART3Makerspaces/EdCqf9xWqdBAmlvez_zzpxsBb-j56RJWqIDflpHdxfxEmA?e=qLmnCW&isSPOFile=1)
