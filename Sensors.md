@@ -1,4 +1,4 @@
-# IoT Box - Eletrical
+# IoT Box - Sensors
 ## ➡️ SCT-13
 
 ![image](https://github.gatech.edu/storage/user/72235/files/0668a675-49c0-445a-a39d-1a15d20d9761)
