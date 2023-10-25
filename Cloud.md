@@ -1,4 +1,4 @@
-# IoT Box - Software
+# IoT Box - Cloud
 
 This is the overall software functionality and how we setup our IoT box. The services included are **Node_Red**, **IoT Core**, **DynamoDB**, **MySQL**, and many others.
 
