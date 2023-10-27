@@ -9,9 +9,9 @@ Product housing and sensor implementation into the machine.
 Circuitry design for the ACS and SCT sensor used. Microcontroller implementation to sensors.
 ## [Firmware](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Firmware) 🖥️
 Programming of BBB and Teensy Firmware to connect to IoT Core.
-## [Cloud](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Cloud) 🌐
+## [Cloud](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Cloud) ☁️
 Processing of received data to AWS IoT Core, lambda functions, and RDS. Display data in a Grafana dashboard.
-## [Analytics](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Analytics)
+## [Analytics](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Analytics) 📈
 
 ## Resources/References
 [Live Project Gantt Chart](https://gtvault.sharepoint.com/:x:/s/VIP-VX4SMART3Makerspaces/EdCqf9xWqdBAmlvez_zzpxsBb-j56RJWqIDflpHdxfxEmA?e=qLmnCW&isSPOFile=1)
