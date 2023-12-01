@@ -1,17 +1,37 @@
 # IoT Box - Housing
 
-## Current Implementation
+## Current Implementation - Last Updated Fall 2023
 
-![](https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/Sticker.png)
-![](https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/Image_4.PNG)
-![](https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/image_2.jpg)
-![](https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/image_3.jpg)
-![](https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/image_1.jpg)
+### sticker - (download from original source for printing)
+<img src="https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/Sticker.png" width="300" height="225" />
+
+### Fastener-Based Housing - Photos & Implementation
+
+<img src="https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/Image_4.PNG" width="300" height="225" />
+<img src="https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/image_2.jpg" width="300" height="225" />
+<img src="https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/image_3.jpg" width="300" height="225" />
+<img src="https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/image_1.jpg" width="300" height="225" />
+
+ The Housing Implementation features a two-part assembly: the top assembly and the bottom assembly, both of which assembly together to create a robust, comprehensive housing. The top assembly features two countersunk holes for M2 x 0.4 x 8mm bolts (McMaster-Carr: 95836A111) to go through and secure the sensor-suite circuitry with 2 M2 x 0.4mm nuts (McMaster-Carr: 90591A111). The bottom assembly features built-in standoffs for mounting the BBB (Beagle Bone Black) which include blind holes for a M2 x 0.4 8mm bolts (McMaster-Carr: 95836A111) to screw into and secure the BBB. Furthermore, it includes blind holes for 6mm x 3mm magnets to be attached with a friction fit and glue if necessary.  
+
+ Both parts of the housing assembly include adequate openings on the shorter ends to provide clearance or cables to be plugged into the BBB or the sensor-suite circuitry without having to either increase the size of the housing or circuit integration.  
+
+ The entire housing assembly is assembled with 4 M5 x 0.8 x 60 mm bolts (McMaster-Carr: 91290A268) and 4 M5 x 0.8 nuts (McMaster-Carr: 90592A095). The nuts are integrated within the housing and the bolts screw in from the top side. The entire housing assembly once secured can be attached magnetically to the machine in question which in this instance is the horizontal band saw. Additionally, the housing features a laminated sticker implemented as a preventative measure for user tampering. Both the sticker, housing, and implementation can be seen in the pictures above. 
+
+## Bill of Materials
+            Part Name        | McMaster-Carr #| Quantity
+    3D Printed – Bottom Half |       N/A      |    1
+    3D Printed – Top Half    |       N/A      |    1
+    M2 x 0.4 x 8mm Bolts     |    95836A111   |    6
+    M2 x 0.4mm Nuts          |    90591A111   |    2
+    M5 x 0.8 x 60 mm Bolts   |    91290A268   |    4
+    M5 x 0.8 Nuts            |    90592A095   |    4
+
 
 ***
 ## Archived
 
-![ecdd62b9-dc19-4f4b-8402-9d4ef0e3bc02](https://github.gatech.edu/storage/user/72235/files/a92aaaf5-8618-4c3f-83d4-7320ca37bf9b)
+<img src="https://github.gatech.edu/storage/user/72235/files/a92aaaf5-8618-4c3f-83d4-7320ca37bf9b" width="400" height="300" />
 
 For the most part, mechanical assembly of the IoT box follows the steps outlined in the IoT box guide on the FIS website:
 https://www.fis.gatech.edu/multisensor-kit-mechanical-assembly/
