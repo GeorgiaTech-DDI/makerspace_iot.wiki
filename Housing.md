@@ -1,3 +1,6 @@
+
+
+
 # IoT Box - Housing
 ![ecdd62b9-dc19-4f4b-8402-9d4ef0e3bc02](https://github.gatech.edu/storage/user/72235/files/a92aaaf5-8618-4c3f-83d4-7320ca37bf9b)
 
