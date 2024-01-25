@@ -16,7 +16,7 @@ it. Once a database is created, information about it can be found in the AWS con
 actually see the data, we need a DBMS or visualization too. This is where
 [MySQL Workbench](#Interacting-with-the-Database-Outside-Lambda) and Grafana are needed.
 
-![Alt text](images/sql/sql_rds_dashboard.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/sql/sql_rds_dashboard.png)
 
 ## Main Use Case
 
@@ -25,7 +25,7 @@ The main effect we want is to store data into our database when it is sent by th
 done in the Lambda function. Sensors sending data triggers the lambda function which connects to the
 database and runs an SQL query to put data in the database.
 
-![Alt text](images/sql/lambda_running_sql.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/sql/lambda_running_sql.png)
 
 For more on what Lambda does, please see the Lambda docs.
 
@@ -44,12 +44,12 @@ MySQL Workbench allows us to interact with MySQL. To get started,
 Once you're in, setup a new database connection providing the necessary info. This info can be found
 in the [AWS RDS](#AWS-RDS) console.
 
-![Alt text](images/sql/workbench_db_config.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/sql/workbench_db_config.png)
 
 Once, run commands as needed to interact with the data. The example below specifies that we want the
 machine metrics dataset and then shows all data in the Sanding_WoodRoom table.
 
-![Alt text](images/sql/basic_workbench_query.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/sql/basic_workbench_query.png)
 
 ## MySQL Docs
 
