@@ -1,5 +1,6 @@
 # Navigation
 [Makerspace IoT Home](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki)
+
 [Introduction & Onboarding](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Introduction-&-Onboarding-for-MSIoT)
 
 [Modular IoT](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/IoT-Box)
