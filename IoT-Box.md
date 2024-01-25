@@ -1,4 +1,4 @@
-# Makerspace IoT - Documentation
+# Makerspace IoT - Modular IoT Documentation
 
 The IoT Box project aims to create an Internet of Things architecture that monitors machines in the Invention Studio to improve and make machine usage safer and more convenient. This project is inspired and guided by the help of **Andrew Dugenske of the Factory Information Systems (FIS) Center** (see [Resources](https://github.gatech.edu/InventionStudio/makerspace_iot/wiki/iotBox_docs#resourcesreferences) for more information). 
 
