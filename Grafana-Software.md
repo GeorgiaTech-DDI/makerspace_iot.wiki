@@ -15,14 +15,14 @@ To connect to a database, first login to Grafana Cloud.
 
 Once you're Grafana Cloud, go to Home > Connections > Data sources > Add data source.
 
-![Alt text](images/grafana/grafana_connection_config.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/grafana/grafana_connection_config.png)
 
 Then, select MySQL from the available options. From here, give the data source a name and configure
 it with the relevant information – Host URL, Database name, Username, and Password. This information
 can be obtained from the software team. Then, scroll down and select _Save & test_ to ensure the
 connection is good. You're now ready to [create a visualization](#reating-a-Visualization).
 
-![Alt text](images/grafana/grafana_connection.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/grafana/grafana_connection.png)
 
 ## Creating/Editing a Visualization
 
@@ -31,15 +31,15 @@ create/edit a visualization, go to Home > Dashboards. From here, you can select 
 dashboard to edit or _New_ to make a new one. Upon selecting _New_, go to New dashboard > Add
 visualization, and then select your data source.
 
-![Alt text](images/grafana/grafana_new_and_existing_dashboards.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/grafana/grafana_new_and_existing_dashboards.png)
 
-![Alt text](images/grafana/grafana_new_dash_select_data_source.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/grafana/grafana_new_dash_select_data_source.png)
 
 Once your data source is selected, you can configure the dashboard to pull data from it. This is
 done by selecting the dataset, table, and columns we want The below image shows an example that
 shows how data changes with time. Note that a time column is essential to do this.
 
-![Alt text](images/grafana/grafana_panel_config.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/grafana/grafana_panel_config.png)
 
 There are many other options for visualizations. Use the menu to the right to select different types
 of charts and graphs. You can also edit colors, fonts, and styles.
@@ -51,7 +51,7 @@ this, go to the dashboard and select Add > Visualization.
 
 To view data, go to Home > Dashboards and select the dashboard with the data you want.
 
-![Alt text](images/grafana/grafana_dashboard_view.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/grafana/grafana_dashboard_view.png)
 
 ## Grafana Docs
 
