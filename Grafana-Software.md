@@ -9,7 +9,7 @@ Grafana is a web tool we use to visualize sensor data that is stored in database
 
 ## Connecting to a Database
 
-![Alt text](images/grafana/grafana_add_data_source.png)
+![Alt text](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/software-docs/images/grafana/grafana_add_data_source.png)
 
 To connect to a database, first login to Grafana Cloud.
 
