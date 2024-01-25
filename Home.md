@@ -14,6 +14,9 @@ MSIoT documents, setups, details on API, and progress.
 ## [➡️ Makerspace Dashboard](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Makerspace-Dashboard)
 TBA
 
+***
+
+
 # [Introduction and Onboarding](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Introduction-&-Onboarding-for-MSIoT)
 💡*What impact does this project create? How does this contribute to the existing IoT and predictive maintenance research?*
 
