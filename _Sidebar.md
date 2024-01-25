@@ -11,3 +11,5 @@
 
 [Makerspace Dashboard](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Makerspace-Dashboard)
 * TBA
+
+[Introduction & Onboarding](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Introduction-&-Onboarding-for-MSIoT)
