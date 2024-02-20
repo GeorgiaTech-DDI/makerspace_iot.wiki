@@ -3,6 +3,7 @@ The project was started by first importing the necessary components onto the Eag
 
 # Schematic
 In the schematic, we connected all of these parts based on the pins. The SDA and SCL pins for each component were connected to a single bus. The power and ground components were later added to the schematic and connected to their respective locations.
+
 <img width="657" alt="Screenshot 2024-02-20 at 10 54 51 AM" src="https://github.com/GeorgiaTech-DDI/makerspace_iot/assets/143838208/9febd1a2-3388-4755-b054-ed9c54065daf">
 
 # Routing
