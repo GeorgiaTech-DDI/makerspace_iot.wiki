@@ -1,7 +1,8 @@
 # Bootup of Python Script on BBB
 `sudo nano /etc/systemd/system/your_script.service`
 
-```[Unit]
+```
+[Unit]
 Description=iot-core-serial.service
 After=network.target eduroam.service
 Wants=eduroam.service
@@ -14,7 +15,8 @@ Restart=on-failure
 RestartSec=10
 
 [Install]
-WantedBy=multi-user.target```
+WantedBy=multi-user.target
+```
 
 
 `sudo systemctl daemon-reload`
