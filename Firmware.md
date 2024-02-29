@@ -24,5 +24,5 @@ Steps needed to take to 'jsonify' the sensor data received in realtime by the Te
 ## [7. Python Alternative Method for Serial Communication 🐍](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Python-Serial_Communication)
 Steps needed for the BBB to communicate with Teensy using Python. This is alternative method if Node-RED ends up not working.
 
-## [7. Establish Bootup for Two Python Scripts Created](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Python_IoT_Bootup)
+## [8. Establish Bootup for Two Python Scripts Created](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Python_IoT_Bootup)
 TBA
