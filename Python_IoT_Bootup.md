@@ -28,4 +28,7 @@ WantedBy=multi-user.target
 `sudo systemctl status iot-core-serial.service`
 
 
+`sudo journalctl -u iot-core-serial.service`
+
+
 
