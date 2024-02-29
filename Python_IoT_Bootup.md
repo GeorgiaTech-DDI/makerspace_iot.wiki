@@ -16,10 +16,14 @@ RestartSec=10
 [Install]
 WantedBy=multi-user.target```
 
+
 `sudo systemctl daemon-reload`
+
 
 `sudo systemctl restart iot-core-serial.service`
 
+
 `sudo systemctl status iot-core-serial.service`
+
 
 
