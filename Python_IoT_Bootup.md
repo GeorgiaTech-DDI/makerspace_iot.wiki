@@ -1,1 +1,16 @@
-Bootup of Python Script on BBB
+# Bootup of Python Script on BBB
+
+`[Unit]
+Description=iot-core-serial.service
+After=network.target eduroam.service
+Wants=eduroam.service
+
+[Service]
+User=root
+WorkingDirectory=[WORKING_DIRECTORY]
+ExecStart=/usr/bin/python3 [FILE LOCATION]
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target`
