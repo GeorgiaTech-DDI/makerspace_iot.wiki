@@ -1,5 +1,5 @@
 # Bootup of Python Script on BBB
-`sudo nano /etc/systemd/system/your_script.service`
+`sudo nano /etc/systemd/system/iot-core-serial.service`
 
 ```
 [Unit]
