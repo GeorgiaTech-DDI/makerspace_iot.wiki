@@ -27,7 +27,7 @@ A sample call to the API will look like the following:
 
 https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getByDate?date_max=2024-05-01&date_min=2022-01-01&asset=Metal_Room_Horizontal_Band_Saw_1&limit=5
 
-Ensure that after the endpoint you use use **/getByDate?**, followed by the desired parameters. The proper format for the dates are **'YYYY-MM-DD'**. The API call will support you a call that does not include asset, so you can simply search for all data points within a certain date range. Simply, do not include **&assett=...** in your call. Similarly, it is optional to include the limit parameter. However, make sure at the absolute minimum you are including a date_min, and a date_max parameter.  
+Ensure that after the endpoint you use use **/getByDate?**, followed by the desired parameters. The proper format for the dates are **'YYYY-MM-DD'**. The API call will support you a call that does not include asset, so you can simply search for all data points within a certain date range. Simply, do not include **&assett=...** in your call. Similarly, it is optional to include the limit parameter. However, make sure at the absolute minimum you are including a date_min, and a date_max parameter, otherwise an error will return.  
 
 
 
