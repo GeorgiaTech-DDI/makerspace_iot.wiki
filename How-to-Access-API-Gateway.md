@@ -1,4 +1,4 @@
-## How to Use API Gateway 🌁
+# How to Use API Gateway 🌁
 
 There are two main ways to utilize the API. They are calling the API by a specific assetID, or calling the API and sorting by a range of dates you would like to grab. Both function calls also allow for the use of a limit function call, allowing you to cap the number of items returned. 
 
