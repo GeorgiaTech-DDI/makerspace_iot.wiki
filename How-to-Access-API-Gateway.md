@@ -2,7 +2,7 @@
 
 There are two main ways to utilize the API. They are calling the API by a specific assetID, or calling the API and sorting by a range of dates you would like to grab. Both function calls also allow for the use of a limit function call, allowing you to cap the number of items returned. 
 
-# Get by AssetID
+## Get by AssetID
 **Parameters:**
 * **limit**: the number of items returned in the json
 * **asset**: the asset of the tool you are looking to get the information from
@@ -15,7 +15,7 @@ The beginning part of the call (tfoqg...) will change every time the api gets de
 
 **April 2024 Note:** At the time of writing this we only have one machine's data in the table, and the asset ID is Metal_Room_Horizontal_Band_Saw_1. Consult the dynamoDB table to naming conventions of other machines once they get implemented. 
 
-# Get by Date
+## Get by Date
 **Parameters:**
 * **asset**: name of asset you want to look at
 * **date_max**: maximum date you want to search for
