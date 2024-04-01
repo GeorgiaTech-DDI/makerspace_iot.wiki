@@ -26,3 +26,6 @@ Grafana is used to create graphs based on data in an RDS
 
 ## [Spring 2024 Cloud API☔️](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Cloud-API-%F0%9F%AA%81)
 In the Spring 2024 semester, we have created a cloud API that is used to query the data generated from the IOT box. 
+
+## [How to Access API Gateway🍇](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/How-to-Access-API-Gateway)
+How to access the API gateway and access the data in the db
