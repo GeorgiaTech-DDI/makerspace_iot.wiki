@@ -33,4 +33,11 @@ A sample response to a proper call to the API should look like the following:
 
 <img width="1440" alt="Screenshot 2024-04-01 at 10 10 59 AM" src="https://github.com/GeorgiaTech-DDI/makerspace_iot/assets/131073785/a8a45d2e-7781-4ab4-a5ca-41afbe473918">
 
+## Get Current Machine Status
+If you want to know if the machine is on or off, add '/status' to the end of the API call. It will return a single json with the key 'status', whose value will be '**on**' or '**off**'. A sample call is: https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/status. A sample response image is below:
+
+<img width="643" alt="Screenshot 2024-04-03 at 10 20 19 AM" src="https://github.com/GeorgiaTech-DDI/makerspace_iot/assets/131073785/bf745c81-07aa-434c-b352-5989f00af7ee">
+
+
+
 
