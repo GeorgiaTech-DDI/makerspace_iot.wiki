@@ -38,6 +38,7 @@ If you want to know if the machine is on or off, add '/status' to the end of the
 
 <img width="643" alt="Screenshot 2024-04-03 at 10 20 19 AM" src="https://github.com/GeorgiaTech-DDI/makerspace_iot/assets/131073785/bf745c81-07aa-434c-b352-5989f00af7ee">
 
+This will return {'status':'on'}, when a value contains a time stamp that is greater (more recent) than one minute ago. If no data point exists with a time_stamp greater than one minute, it will say the machine is off.
 
 
 
