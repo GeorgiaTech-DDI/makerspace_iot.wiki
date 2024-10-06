@@ -6,6 +6,7 @@ Makerspace IoT is a suite of products aiming to digitalize the Flower Invention 
 
 # Documentation
 
+## [➡️ Quickstart] (https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Quickstart-Guide-(Read-me-first!))
 ## [➡️ Modular IoT](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/IoT-Box)
 Project-based on creating an Internet of Things system for data collection of Invention Studio machines. Currently working on the data collection and safety of the Horizontal Band Saw.
 
@@ -14,7 +15,7 @@ MSIoT documents, setups, details on API, and progress.
 ***
 
 
-# [Introduction and Onboarding](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Introduction-&-Onboarding-for-MSIoT)
+# [Introduction and Onboarding](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Quickstart-Guide-(Read-me-first!))
 💡*What impact does this project create? How does this contribute to the existing IoT and predictive maintenance research?*
 
 ➡️**Aim of the project** <br /> Enable data collection for various machine parameters in Flower Invention Studio.
