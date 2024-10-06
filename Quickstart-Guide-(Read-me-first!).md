@@ -1,4 +1,6 @@
-To quickly set up an IoT box, read me. To learn more about the project or previous work from the project, view the in-depth documentation.
+To quickly set up an IoT box, read me. To learn more about the project or previous work from the project, view the in-depth documentation. 
+
+The previous iteration of this project utilized a BeagleBoneBlack, but due to network connectivity issues and connection issues with the Teensy, it was deprecated in the most recent iteration in exchange for a Raspberry Pi; however, much of the github documentation may make reference to the BBB. 
 
 💡Everything you want to know about the project!
 
@@ -24,7 +26,13 @@ We have made an IoT infrastructure which utilizes sensors to noninvasively gathe
 - Temperature sensor MLX 90614<br />
 
 ## ➡️What steps do new people have to take to understand the project?
+1. Setting up the AWS pipeline
+2. Setup Circuit & Teensy
+3. Setup Raspberry Pi to connect to the Teensy
+4. Setup Raspberry Pi to connect to AWS 
+5. Enclose everything
 
+## ➡️Learn more about the sensors. 
 - Know everything about vibration sensor MPU-6050: https://docs.google.com/document/d/1r2neOi8uGhan92e9DjsKKtxxqDJiMkUF84l4lC0W1Pw/edit?usp=sharing <br />
 -  Know everything about temperature sensor MLX90614: https://docs.google.com/document/d/1phhB3WFZrKpIGyd0-lIQMWgj1KDxEgaFxqxmANvgIL0/edit?usp=sharing
 
@@ -34,9 +42,9 @@ We have made an IoT infrastructure which utilizes sensors to noninvasively gathe
 | ----------- | ----------- | ----------- | 
 | Goal 1: To analyze the gathered data and work towards predictive maintenance. | Goal 1: Handle process from IoT Core to Dashboard.       | Goal 1: Provide a sensor suite that can record machine data.       |
 |    | Goal 2: Scale monitoring to multiple machines.   | Goal 2: Create and improve firmware for data transfer to cloud.   |
-| Lead: Aditya Jarial      | Lead: TBD      | Lead: Gate Tangchartsiri |
+
 ## ➡️Hardware used
 - Microcontroller: Teensy 4.0 <br />
 - Microprocessor: Raspberry PI <br />
 - Vibration sensor: MPU 6050 <br />
-- Temperature sensor MLX 90614<br />
+- Temperature sensor MLX 90614 <br />
