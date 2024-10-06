@@ -11,9 +11,6 @@ Project-based on creating an Internet of Things system for data collection of In
 
 MSIoT documents, setups, details on API, and progress.
 
-## [➡️ Makerspace Dashboard](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Makerspace-Dashboard)
-TBA
-
 ***
 
 
