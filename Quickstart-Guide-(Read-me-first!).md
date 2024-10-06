@@ -1,0 +1,1 @@
+To quickly set up an IoT box, read me. To learn more about the project or previous work from the project, view the in-depth documentation.
