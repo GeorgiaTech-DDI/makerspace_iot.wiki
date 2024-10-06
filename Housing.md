@@ -1,6 +1,8 @@
 # IoT Box - Housing
 
-## Current Implementation - Last Updated Fall 2023
+## Current Implementation - Last Updated Fall 2024
+
+## Archived
 
 ### sticker - (download from original source for printing)
 <img src="https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/Sticker.png" width="300" height="225" />
