@@ -2,7 +2,7 @@
 
 ## Current Implementation - Last Updated Fall 2024
 
-## Archived
+## Archived - V2
 
 ### sticker - (download from original source for printing)
 <img src="https://raw.githubusercontent.com/GeorgiaTech-DDI/makerspace_iot/main/images/Housing_Fall_2023/Sticker.png" width="300" height="225" />
@@ -31,7 +31,7 @@
 
 
 ***
-## Archived
+## Archived - V1
 
 <img src="https://github.gatech.edu/storage/user/72235/files/a92aaaf5-8618-4c3f-83d4-7320ca37bf9b" width="400" height="300" />
 
