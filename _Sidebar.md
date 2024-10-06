@@ -12,6 +12,3 @@
 * [Cloud](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Cloud)
 * [Analytics](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Analytics)
 * [Onboarding](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Introduction-&-Onboarding-for-MSIoT)
-
-[Makerspace Dashboard](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Makerspace-Dashboard)
-* TBA
