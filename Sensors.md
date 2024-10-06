@@ -1,4 +1,4 @@
-# MLX906
+# MLX90614
 ## Introduction
 The MLX90614 sensor is a non-contact infrared temperature sensor that communicates using the I2C protocol. The temperatures that are detected are object temperature and ambient temperature. The object temperature range is -70 C to 380 C. The distance range for the temperature sensor is 1 cm - 5 cm. This was found by placing the soldering iron over the sensor and testing at various distance to see any noticeable changes in the temperature.
 
