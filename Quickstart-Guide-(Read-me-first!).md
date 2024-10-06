@@ -29,7 +29,11 @@ We have made an IoT infrastructure which utilizes sensors to noninvasively gathe
 5. Enclose everything
 
 ## ➡️Quickstart Guide
-Circuit Assem
+### 1. Setting up the AWS pipeline
+### 2. Circuit Assembly & Teensy Connection
+### 3. Raspberry Pi to Teensy
+### 4. Raspberry Pi to AWS
+### 5. Enclose Everything
 
 ## ➡️Learn more about the sensors. 
 - Know everything about vibration sensor MPU-6050: https://docs.google.com/document/d/1r2neOi8uGhan92e9DjsKKtxxqDJiMkUF84l4lC0W1Pw/edit?usp=sharing <br />
