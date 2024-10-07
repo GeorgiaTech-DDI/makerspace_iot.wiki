@@ -17,7 +17,7 @@ We have made an IoT infrastructure which utilizes sensors to noninvasively gathe
 
 ## ➡️Hardware used
 - Microcontroller: Teensy 4.0 <br />
-- Microprocessor: Raspberry PI <br />
+- Microprocessor: Raspberry Pi <br />
 - Vibration sensor: MPU 6050 <br />
 - Temperature sensor MLX 90614<br />
 
@@ -59,7 +59,7 @@ We have made an IoT infrastructure which utilizes sensors to noninvasively gathe
 `sudo apt-get install minicom`
 `pip install AWSIoTPythonSDK`
 `pip install pyserial`
-4. Now you can run this script to connect to AWS after entering the token values for your AWS connection.
+4. Now you can run this [script](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/3%20-%20Raspberry%20Pi/serialToAWS.py) to connect to AWS after entering the token values for your AWS connection.
 5. To ensure that the script will run regardless, we will create a tmux session and create a shell script to start the tmux session on reboot.
 `sudo apt install tmux`
 `nano ~/start_tmux_session.sh`
