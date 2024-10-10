@@ -79,6 +79,9 @@ After putting the code in the function, your Lambda function is now properly con
 
 **DynamoDB**
 The process of creating the DynamoDB table is pretty straightforward. Here is a step by step guide on how to create it and set it up.
+1. On the DynamoDB page, hit create table. Give your table a name (in the lambda function code, we have the DynamoDB table named IoT_Box_Data, but you can name it anything as long as you change this value too in the lambda function)
+2. When creating the table, set the partition key to 'time_stamp' with a string value, and set the sort key to 'assetID' that is a String. Use default settings and then hit create table. 
+3. Congrats! You have now established the entire AWS pipeline.
 
 
 
