@@ -54,7 +54,10 @@ IoT Core acts as the 'middle man' between the raspberry pi and AWS, as it is abl
 }` 
 6. Once you are done with that, select **create thing**. 
 7. After creating your thing, you will be prompted to download certificates, public keys and private keys for the thing. **DOWNLOAD ALL OF THEM**. This is an extremely important step, as you will not have the chance to download them again and they are vital to accessing IoT core on the raspberry pi. 
+
+
 After downloading the certificates, the thing has now been created! Now we need to establish a way to send the data to a Lambda function.
+
 1. Still in IoT Core, select the drop down under **message routing** and select **rules**. Hit **create rule**
 2. Give your rule a descriptive name and hit next. 
 3. Using SQL version 2016-03-23, pase the following in the SQL statement box: `SELECT * FROM '/bbb_test'`. **Note:** the '/bbb_test' could be changed to anything, we are just going to be using the /bbb_test topic for this example.
@@ -66,7 +69,15 @@ If you are curious/want to go about testing and ensure data is being received by
 
 **Lambda:**
 The overall functionality of the lambda function is simple. It takes in the data and then formats it and sends it to the DynamoDB table.
+Here's how you create your own Lambda function:
+1. Select Create function, and then select Author From Scratch. Give your function a name, and then change the run time to Python 3.12
+2. I did not change any other settings of the lambda function. Now hit create function.
+3. After creating the function, all that is left is to put the code in the function. **HOW TO GET CODE IN FUNCTION/ON GITHUB**
 
+After putting the code in the function, your Lambda function is now properly configured and ready to go!
+
+**DynamoDB**
+The process of creating the DynamoDB table is pretty straightforward. Here is a step by step guide on how to create it and set it up.
 
 
 
