@@ -72,7 +72,7 @@ The overall functionality of the lambda function is simple. It takes in the data
 Here's how you create your own Lambda function:
 1. Select Create function, and then select Author From Scratch. Give your function a name, and then change the run time to Python 3.12
 2. I did not change any other settings of the lambda function. Now hit create function.
-3. After creating the function, all that is left is to put the code in the function. **HOW TO GET CODE IN FUNCTION/ON GITHUB**
+3. After creating the function, all that is left is to put the code in the function. Here is a link to the code within GitHub. Simply copy the code into the code source portion of the lambda function: [Lambda Function Code](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/1%20-%20AWS/IotBoxLambdaFunction.py)
 
 After putting the code in the function, your Lambda function is now properly configured and ready to go!
 
