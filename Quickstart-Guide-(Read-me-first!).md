@@ -30,6 +30,44 @@ We have made an IoT infrastructure which utilizes sensors to noninvasively gathe
 
 ## ➡️Quickstart Guide
 ### 1. Setting up the AWS pipeline
+Within AWS there are 3 main services being used to establish the base pipeline. 
+* IoT Core
+* Lambda
+* DynamoDB
+
+**IoT Core:**
+IoT Core acts as the 'middle man' between the raspberry pi and AWS, as it is able to receive the data from the raspberry pi and then send it to various services within AWS. Here is the step by step process for establishing the pipeline in IoT Core (the following is written in 2024 so some wording/location of buttons may have changed over the years).
+1. In IoT core on AWS, on the left hand menu select the drop down under **All Devices** (which is under **Manage**) and click on **Things**
+2. Select **Create Thing**
+3. Click **Create Single thing**, and give it a name (I did not change any of the default settings on the thing)
+4. When prompted for a device certificate, select **Auto-generate a new certificate**
+5. When you get prompted to create a policy, create a policy with the following policy:
+`{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "*",
+      "Resource": "*"
+    }
+  ]
+}` 
+6. Once you are done with that, select **create thing**. 
+7. After creating your thing, you will be prompted to download certificates, public keys and private keys for the thing. **DOWNLOAD ALL OF THEM**. This is an extremely important step, as you will not have the chance to download them again and they are vital to accessing IoT core on the raspberry pi. 
+After downloading the certificates, the thing has now been created! Now we need to establish a way to send the data to a Lambda function.
+1. Still in IoT Core, select the drop down under **message routing** and select **rules**. Hit **create rule**
+2. Give your rule a descriptive name and hit next. 
+3. Using SQL version 2016-03-23, pase the following in the SQL statement box: `SELECT * FROM '/bbb_test'`. **Note:** the '/bbb_test' could be changed to anything, we are just going to be using the /bbb_test topic for this example.
+4. Under rule actions, select the lambda option to send a message to a lambda function. Now select the lambda function you would like to send the data to (**Note:** you might have to create the lambda function now)
+5. Review the rule and hit create!
+Now you have created a way for data to be sent to IoT core, and a way for the data to be sent to a lambda function.
+
+If you are curious/want to go about testing and ensure data is being received by IoT core, on the left hand menu, go to MQTT test client. Subscribe to the '/bbb_test' filter. Now if any data gets received by that client, it will show up within this test client page. 
+
+**Lambda:**
+The overall functionality of the lambda function is simple. It takes in the data and then formats it and sends it to the DynamoDB table.
+
+
 
 
 ### 2. Circuit Assembly & Teensy Connection
