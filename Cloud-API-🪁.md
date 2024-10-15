@@ -42,7 +42,7 @@ Requires:
 date_min: lower date on range
 date_max: upper date on range (MUST BE GREATER THAN date_min)
 
-Example call: https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getByDate?date_max=2024-11-08&date_min=2024-01-01&limit=10&asset=IoT-1
+Example call: https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getByDate?date_max=2024-11-08&date_min=2024-01-01&limit=10&asset=Metal_Room_Horizontal_Band_Saw_1
 
 
 **Fall 2024 Note:** While I was trying to get the API up and running again, I was experiencing a lot of timeout issues within the API. When I tried debugging the lambda function and placed print statements in each function, the API suddenly worked. I'm not too sure why this worked, but it solved the timeout issues, so it might be the solution. 
