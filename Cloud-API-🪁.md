@@ -22,8 +22,21 @@ Will return 200 values from the table, good for testing overall functionality of
 Requires:
 * limit
 * asset
+
 limit: limits how many items are in the query
 asset: the asset name you are looking for in the database
+
+### /getByDate
+Requires:
+* asset
+* date_min
+* date_max
+* limit
+
+date_min: lower date on range
+date_max: upper date on range (MUST BE GREATER THAN date_min)
+
+
 
 
 
