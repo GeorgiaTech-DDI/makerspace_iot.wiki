@@ -130,6 +130,19 @@ Type this within the shell script:
 ### 5. Enclose Everything
 
 ### 6. Accessing the data within DynamoDB using the API.
+For a full in-depth guide on how to use the API, reference the following [page.](https://github.com/GeorgiaTech-DDI/makerspace_iot/wiki/Cloud-API-%F0%9F%AA%81)
+
+**Brief API use guide:**
+
+For a brief how to guide. Here is how to utilize the API. The API currently has many functions you can call that can be used to query the database differently. For a simple call to get values with a certain AssetID, use the following: 
+
+https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getByAssetID?limit=10&asset=IoT-1
+
+If the above link is not working, the link to call the API may have changed over time. To find the updated link, go to AWS API Gateway in the AWS console. Hit stages in the left menu, and look at the invoke URL. This is the URL used to call the API. 
+
+Simply edit asset='...' with whatever value you want. 
+**Note:** when querying for an asset with a lot of values, make sure you put a limit to ensure the API does not timeout. 
+**Also Note:** I was experiencing a lot of issues when looking at the API in Fall 2024. The request would always timeout no matter what the request was. When I added a print statement in a function, it would work perfectly, and query the database as intended. So, I'm not really sure how that fixed the issue but it did. 
 
 
 
