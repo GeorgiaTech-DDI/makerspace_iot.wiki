@@ -129,6 +129,10 @@ Type this within the shell script:
 
 ### 5. Enclose Everything
 
+### 6. Accessing the data within DynamoDB using the API.
+
+
+
 ## ➡️Learn more about the sensors. 
 - Know everything about vibration sensor MPU-6050: https://docs.google.com/document/d/1r2neOi8uGhan92e9DjsKKtxxqDJiMkUF84l4lC0W1Pw/edit?usp=sharing <br />
 -  Know everything about temperature sensor MLX90614: https://docs.google.com/document/d/1phhB3WFZrKpIGyd0-lIQMWgj1KDxEgaFxqxmANvgIL0/edit?usp=sharing
