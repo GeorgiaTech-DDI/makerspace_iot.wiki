@@ -138,9 +138,10 @@ For a brief how to guide. Here is how to utilize the API. The API currently has 
 
 https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getByAssetID?limit=10&asset=IoT-1
 
+Simply edit asset='...' with whatever value you want. 
+
 If the above link is not working, the link to call the API may have changed over time. To find the updated link, go to AWS API Gateway in the AWS console. Hit stages in the left menu, and look at the invoke URL. This is the URL used to call the API. 
 
-Simply edit asset='...' with whatever value you want. 
 
 **Note:** when querying for an asset with a lot of values, make sure you put a limit to ensure the API does not timeout. 
 
