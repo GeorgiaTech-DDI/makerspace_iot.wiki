@@ -13,3 +13,18 @@ Note: a sample call to the API may look like the following: https://tfoqg3fqx0.e
 
 Note: ignore if the link above does not work, as the link changes each time you deploy the api, simply review the format to see what a call typically looks like. 
 
+## API Functions
+
+### /all
+Will return 200 values from the table, good for testing overall functionality of API. 
+
+### /getByAssetID
+Requires:
+* limit
+* asset
+limit: limits how many items are in the query
+asset: the asset name you are looking for in the database
+
+
+
+
