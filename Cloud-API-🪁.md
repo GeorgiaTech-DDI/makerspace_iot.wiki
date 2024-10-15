@@ -42,7 +42,7 @@ Requires:
 date_min: lower date on range
 date_max: upper date on range (MUST BE GREATER THAN date_min)
 
-Example call:
+Example call: https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getByDate?date_max=2024-11-08&date_min=2024-01-01&limit=10&asset=IoT-1
 
 
 
