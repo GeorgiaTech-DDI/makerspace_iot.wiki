@@ -1,6 +1,16 @@
 # IoT Box - Housing
 
 ## Current Implementation - Last Updated Fall 2024
+### COTS Case + Laser Cut Interface: 
+COTS Case [Link:](https://www.amazon.com/Otdorpatio-Junction-Waterproof-Electrical-200x120x75/dp/B0CQFZ4S81/ref=sr_1_5?dib=eyJ2IjoiMSJ9.pqPtF0nQ4RA2h3fE0i2YeZo_9kUv-a99dpbNJIMTL9EUA5YDXkiG-F9Bf1Ai7Z-8oE1dftjIbGfG2aHqWvxswQfJRDE1l8uVdWGnAu8TOj5I_xF8wnAWeBBvatDYEFzt_DdlRDe7PXyTaugtAyoVX0b1JpcwxbaN-)
+
+Laser Cut Piece:
+Laser cut [this:](https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/IoT_Plate.SLDPRT) part on 0.25" material (preferably MDF or Acrylic)
+<img src="https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/images/laser_cut_adapter.png" width="300" height="225" />
+
+Combined Implementation:
+Using 6-32 Screws, screw in standoffs to MDF plate for PCB. Then screw in laser cut plate into COTS housing and drill a hole approximately where the hole is for the Raspberry Pi. Finally, place the Raspberry Pi in the case and screw the PCB board on top, locking everything into place. For attaching onto a machine, utilized double sided tape to attach it and tape up the hole around the power cable to ensure debris doesn't enter the housing. 
+<img src="https://github.com/GeorgiaTech-DDI/makerspace_iot/blob/main/images/assembled_housing.jpg" width="300" height="225" />
 
 ## Archived - V2
 
