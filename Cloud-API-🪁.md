@@ -13,36 +13,60 @@ Note: a sample call to the API may look like the following: https://tfoqg3fqx0.e
 
 Note: ignore if the link above does not work, as the link changes each time you deploy the api, simply review the format to see what a call typically looks like. 
 
+There are 3 functions within the API users can call. They are discussed below. The format for all of them are similar, and as the link changes or function names change ensure that the format remains the same. The format should be:
+
+[API LINK].com/dev/[FUNCTION_NAME]?[parameter]=[parameter_value]&[parameter]=[parameter_value]
+
+
 ## API Functions
 
-### /all
-Will return 200 values from the table, good for testing overall functionality of API.
+### /getAllDataByAsset
+Requires:
+* Asset ID
+
+Returns every data point that belongs to a certain asset within the DynamoDB table. Simply put the needed asset as the parameter within the API call.  
 
 
-Example call: https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/all
+Example call: https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getAllDataByAsset?asset=IoT-2
 
-### /getByAssetID
+### /getDataByDateWithLimit
 Requires:
 * limit
 * asset
+* date_min
+* date_max
 
 limit: limits how many items are in the query
+
 asset: the asset name you are looking for in the database
 
-Example call: https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getByAssetID?limit=10&asset=Metal_Room_Horizontal_Band_Saw_1
+date_min: lower date on range
+
+date_max: upper date on range (MUST BE GREATER THAN date_min)
 
 
-### /getByDate
+This function returns all data from the DB for a certain asset, but this includes a date range as well as a limit to how many items are returned. 
+
+
+Example call: https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getAllDataByDate?asset=IoT-2&date_max=2024-11-20&date_min=2024-11-01&limit=10
+
+
+### /getAllDataByDate
 Requires:
 * asset
 * date_min
 * date_max
-* limit
+
+asset: the asset name you are looking for in the database
 
 date_min: lower date on range
+
 date_max: upper date on range (MUST BE GREATER THAN date_min)
 
-Example call: https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getByDate?date_max=2024-11-08&date_min=2024-01-01&limit=10&asset=Metal_Room_Horizontal_Band_Saw_1
+This function returns EVERY data point that is between the min and max date for a given asset. There is no limit so it returns every data point between the two values. 
+
+Example call: https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getAllDataByDate?asset=IoT-2&date_max=2024-11-20&date_min=2024-11-01
+
 
 
 **Fall 2024 Note:** While I was trying to get the API up and running again, I was experiencing a lot of timeout issues within the API. When I tried debugging the lambda function and placed print statements in each function, the API suddenly worked. I'm not too sure why this worked, but it solved the timeout issues, so it might be the solution. 
