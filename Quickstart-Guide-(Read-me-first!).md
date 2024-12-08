@@ -136,14 +136,11 @@ For a full in-depth guide on how to use the API, reference the following [page.]
 
 For a brief how to guide. Here is how to utilize the API. The API currently has many functions you can call that can be used to query the database differently. For a simple call to get values with a certain AssetID, use the following: 
 
-https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getAllDataByAsset?asset=IoT-2
+https://tfoqg3fqx0.execute-api.us-east-1.amazonaws.com/dev/getAllDataByOneDateHalf?asset=IoT-1&date=2024-11-15&part=1
 
-Simply edit asset='...' with whatever value you want. 
+Simply edit asset='...' with whatever value you want, and change the date to the certain date you would like. The part represents the part of the day you would like to get data from. So part 1 will be midnight (12AM) to noon (12PM) and part 2 will be noon (12PM) to midnight of the next day.
 
 If the above link is not working, the link to call the API may have changed over time. To find the updated link, go to AWS API Gateway in the AWS console. Hit stages in the left menu, and look at the invoke URL. This is the URL used to call the API. 
-
-
-**Also Note:** I was experiencing a lot of issues when looking at the API in Fall 2024. The request would always timeout no matter what the request was. When I added a print statement in a function, it would work perfectly, and query the database as intended. So, I'm not really sure how that fixed the issue but it did. 
 
 
 
