@@ -17,7 +17,7 @@ The main API functions are discussed below. The format for all of them are simil
 
 [API LINK].com/dev/[FUNCTION_NAME]?[parameter]=[parameter_value]&[parameter]=[parameter_value]
 
-**NOTE:** AWS API Gateway has a hard 29 second timeout for API calls. What this means is that the function has 29 seconds to return something to the user (has 29 seconds to return something on the browser), and if nothing is returned, it is considered a timeout and the function stops. This is a large issue for our function, as each day contains a large amount of data points (86400) that represent each second of each day. As a result, our functions needed to altered to fit these demands. 
+**NOTE:** AWS API Gateway has a hard 29 second timeout for API calls. What this means is that the function has 29 seconds to return something to the user (has 29 seconds to return something on the browser), and if nothing is returned, it is considered a timeout and the function stops. This is a large issue for our function, as each day contains a large amount of data points (86400) that represent each second of each day. As a result, our functions needed to altered to fit these demands. This is why there is no function to return the data from a single date, and if we want to get the data from a date we need to split it in half and get half of the date's data.
 
 
 ## API Functions
